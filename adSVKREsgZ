@@ -1,0 +1,24 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Calculate the sum of the list
+total_sum = sum(random_list)
+
+# Print the list and the sum
+print("Random list:", random_list)
+print("Sum of the list:", total_sum)
+
+# Sort the list in ascending order
+random_list.sort()
+print("Sorted list:", random_list)
+
+# Generate a random number
+random_number = random.randint(1, 50)
+
+# Check if the random number is in the list
+if random_number in random_list:
+    print(f"{random_number} is in the list")
+else:
+    print(f"{random_number} is not in the list")
